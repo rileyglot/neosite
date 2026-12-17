@@ -137,6 +137,9 @@ a:visited {
     bottom: 0;
     overflow: hidden;
 }
+.osaka-image-middle:hover {
+    cursor: pointer;
+}
 
 
 /* */
