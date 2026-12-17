@@ -1,0 +1,137 @@
+/* # IS ID */
+/* . IS CLASS */
+
+p, div {
+    color: white;
+}
+
+body {
+    margin: 0;
+    background-color: black;
+}
+
+/**/
+/**/
+/* small screen warning currently broke, need to fix */
+/**/
+/**/
+
+.smallscreen {
+    display: flex;
+    flex-direction: column;
+    position:absolute;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 1000%;
+    height: 1000%;
+    background-color: #020914;
+}
+
+@media (max-width: 1290px) {
+            #screen-size { display:none; }
+            #header { display:none; }
+            #main-section { display:none }
+            #left-sidebar { display:none; }
+            #right-sidebar { display:none; }
+            #left-ad { display: none; }
+            #right-ad { display: none; }
+
+            .smallscreen { display:flex; }
+        }
+@media (min-width: 1291px) {
+            #screen-size { display:flex; }
+            #header {display:flex }
+            #main-section { display:flex }
+            #left-sidebar { display:block; }
+            #right-sidebar { display:block; }
+
+            .smallscreen { display:none; }
+        }
+
+#screen-size {
+  display: flex;
+  min-height: 100vh;
+  margin: 0;
+  align-items: center;
+  justify-content: center;
+  background-color: black;
+}
+
+#sidebars-space {
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+}
+
+#left-ad {
+    position: fixed;
+    top: 40vmin;
+    border: 1px solid grey;
+    
+}
+
+#right-ad {
+    position: fixed;
+    top: 40vh;
+    border: 1px solid grey;
+    
+}
+
+#main-section {
+    display: flex;
+    flex-direction: column;
+    background-color: #020914;
+    height: 150vh;
+    /* width: 66%; */
+    flex: 6;
+    min-width: 1200px;
+    border: 5px solid white;
+    border-top: 0;
+    border-bottom: 0;
+}
+
+#left-sidebar {
+    display: flex;
+    /* width: auto; */
+    flex: 1;
+    justify-content: center;
+    height: 100vh;
+    background-color: black;
+}
+
+#right-sidebar {
+    display: flex;
+    /* width: auto; */
+    flex: 1;
+    height: 100vh;
+    background-color: black;
+}
+
+#osaka-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 10px inset aliceblue;
+    width: 300px;
+    height: 300px;
+    background-image: url('assets/sparkling-blue.gif');
+}
+
+.osaka-image {
+    min-height: 33%;
+}
+
+.section-1 {
+    height: 100vh;
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#header {
+    width: 100%;
+    height: 200px;
+    background-color: red;
+}
