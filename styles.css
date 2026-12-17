@@ -50,6 +50,12 @@ a:visited {
     height: 125px;
     width: auto;
 }
+@media (max-width: 850px) {
+            .header-gif { height: 75px; }
+        }
+@media (min-width: 851px) {
+            .header-gif { height: 125px; }
+        }
 
 
 
@@ -95,6 +101,7 @@ a:visited {
 
 #content-2 {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-evenly;
     align-items: center;
     padding-top: 40px;
@@ -109,6 +116,7 @@ a:visited {
     position: relative;
     border: 10px inset aliceblue;
     width: 20%;
+    min-width: 300px;
     height: auto;
     aspect-ratio: 1/1;
     background-image: url('assets/sparkling-blue.gif');
