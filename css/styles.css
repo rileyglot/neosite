@@ -179,7 +179,7 @@ h1, h2 {
             #sidebars { display: none }
             #contents { width: 100% }
             .all-content { margin-left: 0px }
-            #dropdown-button { display: fixed }
+            #dropdown-button { display: flex }
         }
 @media (min-width: 851px) {
             #sidebars { display: flex }
@@ -226,6 +226,9 @@ h1, h2 {
 
 /* Dropdown sidebar */
 #dropdown-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     position: fixed;
     background-color: #4C1E8E;
     text-shadow: white 0px 0px 13px;
@@ -253,6 +256,18 @@ h1, h2 {
     background-color: black;
     opacity: 0.7;
 }
+@media (max-width: 850px) {
+            #sidebars { display: none }
+            #contents { width: 100% }
+            .all-content { margin-left: 0px }
+            #dropdown-button { display: flex }
+        }
+@media (min-width: 851px) {
+            #sidebars { display: flex }
+            #contents { width: 85% }
+            .all-content { margin-left: 10px }
+            #dropdown-button { display: none }
+        }
 
 
 
