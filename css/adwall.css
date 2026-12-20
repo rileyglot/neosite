@@ -1,6 +1,6 @@
 @font-face {
     font-family: mojangles;
-    src: url(assets/fonts/mojangles.otf);
+    src: url(../assets/fonts/mojangles.otf);
 }
 * {
     font-family: mojangles;

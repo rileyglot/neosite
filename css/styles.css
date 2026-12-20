@@ -22,6 +22,9 @@ body {
     font-family: 'Pixelify Sans';font-size: 22px;
     color: #ffb000;
 }
+p {
+    line-height: 110%;
+}
 a {
     color: #ffb000;
     margin-bottom: 10px;
@@ -100,15 +103,22 @@ h1, h2 {
 #content-1 {
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: space-around;
 }
 #c1-section-1 {
-    
+    max-width: 75%;
 }
 #c1-section-2 {
-    width: fit-content;
-    align-self: center;
+
 }
+@media (max-width: 850px) {
+            #content-1 { flex-direction: column; }
+            #c1-section-1 { max-width: 100%; }
+        }
+@media (min-width: 851px) {
+            #content-1 { flex-direction: row; }
+            #c1-section-1 { max-width: 75%; }
+        }
 
 #content-2 {
     display: flex;
@@ -183,7 +193,7 @@ h1, h2 {
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-color: #4C1E8E;
+    background-color: #1c1234;
     border-radius: 25px;
     padding: 20px;
     margin: 10px;
