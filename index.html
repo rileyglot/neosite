@@ -4,29 +4,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>redux</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/styles.css">
     <link href='assets/fonts/mojangles.otf' rel='stylesheet'>
     <link rel="icon" href="assets/osaka-desk.gif">
     <audio id="ohmygah" src="assets/ohmygah.mp3" preload="auto"></audio>
   </head>
 
   <body>
+    <div id="dropdown-button" style="margin:auto;" onclick="toggleSidebar()"><p style="margin:auto;">☰</p></div>
+    <div id="dropdown-background"></div>
+
+
     <section id="main-content">
         <div id="header">
             <img class="header-gif" src="assets/purple-galaxy.gif">
-            <h1>redux</h1>
+            <h1 >redux</h1>
             <img class="header-gif" src="assets/purple-galaxy.gif">
 
 
         </div>
         <div id="the-good-stuff">
             <div id="sidebars">
-                <div id="sidebar-1" class="all-sidebars">
+                <div id="sidebar-nav" class="all-sidebars">          <!-- Navigation */ -->
                     <a href="index.html">Home</a>
-                    <a href="index.html">About</a>
-                    <a href="index.html">Projects</a>
+                    <a href="index.html" style="margin:0; ">Projects</a>
                 </div>
-                <div id="sidebar-2" class="all-sidebars">
+                <div id="sidebar-visitors" class="all-sidebars">          <!-- Visitor counter -->
                     <p style="margin: 0;">Total site visits</p>
                     <a href='https://www.free-counters.org/'></a> 
                     <div align=center>
@@ -34,6 +37,25 @@
                             <img src='https://www.counter12.com/img-WZbzb94WBbyAA9d9-70.gif' border='0' alt='counter'>
                         </a>
                         <script type='text/javascript' src='https://www.counter12.com/ad.js?id=WZbzb94WBbyAA9d9'></script>
+                    </div>
+                </div>
+                <div id="sidebar-moon" class="all-sidebars">          <!-- Moon phases -->
+                    <div id="moon-widget">
+                        <p style="margin:0">Current moon phase</p>
+                        <img src="assets/moon.gif">
+                        <br>
+                        <span id="moon-icon"></span>
+                        <span id="moon-name"></span>
+                    </div>
+                </div>
+                <div id="sidebar-music" class="all-sidebars">
+                    <div id="player">
+                        <p id="track-title"></p>
+                        <button id="prev">⏮</button>
+                        <button id="play">▶</button>
+                        <button id="next">⏭</button>
+                        <input id="progress" type="range" min="0" max="100" value="0">
+                        <audio id="audio"></audio>
                     </div>
                 </div>
                 
@@ -74,7 +96,10 @@
 
     </section>
 
-    <script src="index.js"></script>
+    <script src="js/mobile-sidebar.js"></script>
+    <script src="js/moon/astronomy.browser.min.js"></script>
+    <script src="js/moon/moon-phase.js"></script>
+    <script src="js/music.js"></script>
   </body>
 
 </html>
