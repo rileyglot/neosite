@@ -8,7 +8,7 @@ function toggleSidebar() {
     document.getElementById("sidebars").style.width = "95%";
     document.getElementById("sidebars").style.left = "0";
     document.getElementById("sidebars").style.right = "0";
-    document.getElementById("sidebars").style.top = "-180px";
+    document.getElementById("sidebars").style.top = "-150px";
     document.getElementById("sidebars").style.zIndex = "10";
     document.getElementById("sidebars").style.backgroundColor = "#1c1234";
     document.getElementById("sidebars").style.borderRadius = "25px";
