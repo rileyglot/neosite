@@ -1,7 +1,8 @@
 const tracks = [
-  { title: "Super Mario Galaxy - Space Junk Galaxy", src: "assets/music/space-junk-galaxy.mp3" },
+  { title: "Mahito Yokota - Space Junk Road", src: "assets/music/space-junk-galaxy.mp3" },
   { title: "Hiroshi Yoshimura - Time After Time", src: "assets/music/time-after-time.mp3" },
-  { title: "OSRS - Prospering Fortune", src: "assets/music/prospering-fortune.mp3"}
+  { title: "OSRS - Prospering Fortune", src: "assets/music/prospering-fortune.mp3"},
+  { title: "C418 - Aria Math", src: "assets/music/aria-math.mp3" }
 ];
 let current = 0;
 const audio = document.getElementById("audio");

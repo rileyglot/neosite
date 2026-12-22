@@ -9,7 +9,7 @@
 #main-content {
     display: flex;
     flex-direction: column;
-    width: 80%;
+    width: 85%;
     min-width: 500px;
     height: 100%;
     margin-left: auto;
@@ -90,7 +90,8 @@ h1, h2 {
 }
 .all-content {
     /* background-color: #4C1E8E; */
-    background-color: #1c1234;
+    /* background-color: #1c1234; */
+    background-image: url(../assets/content-bg.gif);
     border-radius: 25px;
     padding: 20px;
     margin: 10px;
@@ -234,7 +235,8 @@ h1, h2 {
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-color: #1c1234;
+    /* background-color: #1c1234; */
+    background-image: url("../assets/content-bg.gif");
     border-radius: 25px;
     padding: 20px;
     margin: 10px;
@@ -311,7 +313,51 @@ h1, h2 {
         }
 
 
+#player {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#title-box {
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#track-title {
+    text-align: center;
+}
+@media (max-width: 850px) {
+            #title-box { height: 60px; }
+@media (min-width: 851px) {
+            #title-box { height: 100px; }
+        } }
+#music-buttons-section {
+    display: flex;
+    justify-content: center;
+}
+#prev {
+    
+}
+#play {
+    
+}
+#next {
+    
+}
+.music-btn {
+    background-color: darkorchid;
+    border: 1px solid white;
+    border-radius: 5px;
+    margin: 1px;
+}
+.music-button-icon {
+    margin: auto;
+}
+#progress {
+    color: darkorchid
 
+}
 
 
 
