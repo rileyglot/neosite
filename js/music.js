@@ -2,7 +2,9 @@ const tracks = [
   { title: "Mahito Yokota - Space Junk Road", src: "assets/music/space-junk-galaxy.mp3" },
   { title: "Hiroshi Yoshimura - Time After Time", src: "assets/music/time-after-time.mp3" },
   { title: "OSRS - Prospering Fortune", src: "assets/music/prospering-fortune.mp3"},
-  { title: "C418 - Aria Math", src: "assets/music/aria-math.mp3" }
+  { title: "C418 - Aria Math", src: "assets/music/aria-math.mp3" },
+  { title: "Mahito Yokota - World 2 (SMG2)", src: "assets/music/world-2.mp3" },
+  { title: "Toby Fox - Another Medium", src: "assets/music/another-medium.mp3" },
 ];
 let current = 0;
 const audio = document.getElementById("audio");
