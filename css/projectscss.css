@@ -1,0 +1,21 @@
+#projects-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+#projects-header-body {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#ph-section-1 {
+    max-width: 90%;
+}
+#ph-section-1 p {
+    text-align: center;
+}
+#ph-section-2 {
+
+}
